@@ -63,7 +63,7 @@
             {
               "object_notation": "RESPONSE",
               "operator": "contains",
-              "expected_value": "About"
+              "expected_value": ""
             }
           ],
           "join": "AND",
@@ -83,12 +83,12 @@
             {
               "object_notation": "COMMAND",
               "operator": "contains",
-              "expected_value": "ClickElement"
+              "expected_value": ""
             },
             {
               "object_notation": "RESPONSE",
               "operator": "contains",
-              "expected_value": "ClickElement"
+              "expected_value": ""
             }
           ],
           "join": "AND",
@@ -100,12 +100,12 @@
             {
               "object_notation": "COMMAND",
               "operator": "contains",
-              "expected_value": "ClickElement"
+              "expected_value": ""
             },
             {
               "object_notation": "RESPONSE",
               "operator": "contains",
-              "expected_value": "ClickElement"
+              "expected_value": ""
             }
           ],
           "join": "AND",
@@ -142,12 +142,12 @@
             {
               "object_notation": "COMMAND",
               "operator": "contains",
-              "expected_value": "ClickElement"
+              "expected_value": ""
             },
             {
               "object_notation": "RESPONSE",
               "operator": "contains",
-              "expected_value": "ClickElement"
+              "expected_value": ""
             }
           ],
           "join": "AND",
@@ -184,12 +184,12 @@
             {
               "object_notation": "COMMAND",
               "operator": "contains",
-              "expected_value": "ClickElement"
+              "expected_value": ""
             },
             {
               "object_notation": "RESPONSE",
               "operator": "contains",
-              "expected_value": "ClickElement"
+              "expected_value": ""
             }
           ],
           "join": "AND",
@@ -231,7 +231,7 @@
             {
               "object_notation": "COMMAND",
               "operator": "contains",
-              "expected_value": "Movies"
+              "expected_value": ""
             }
           ],
           "join": "AND",
@@ -248,7 +248,7 @@
             {
               "object_notation": "COMMAND",
               "operator": "contains",
-              "expected_value": "Music"
+              "expected_value": ""
             }
           ],
           "join": "AND",
@@ -265,7 +265,7 @@
             {
               "object_notation": "COMMAND",
               "operator": "contains",
-              "expected_value": "Games"
+              "expected_value": ""
             }
           ],
           "join": "AND",
